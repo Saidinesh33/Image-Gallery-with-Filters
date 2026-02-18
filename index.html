@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Image Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✨ Premium Image Gallery</h1>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="tech">Technology</button>
+        <button class="filter-btn" data-filter="people">People</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+    </div>
+
+    <div class="gallery">
+
+        <div class="image-card nature">
+            <img src="https://picsum.photos/500/350?random=1">
+            <div class="overlay">Nature View</div>
+        </div>
+
+        <div class="image-card tech">
+            <img src="https://picsum.photos/500/350?random=2">
+            <div class="overlay">Technology</div>
+        </div>
+
+        <div class="image-card people">
+            <img src="https://picsum.photos/500/350?random=3">
+            <div class="overlay">People</div>
+        </div>
+
+        <div class="image-card animals">
+            <img src="https://picsum.photos/500/350?random=4">
+            <div class="overlay">Animals</div>
+        </div>
+
+        <div class="image-card nature">
+            <img src="https://picsum.photos/500/350?random=5">
+            <div class="overlay">Forest</div>
+        </div>
+
+        <div class="image-card tech">
+            <img src="https://picsum.photos/500/350?random=6">
+            <div class="overlay">Coding</div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span id="closeBtn">&times;</span>
+    <img id="lightboxImg">
+    <p id="lightboxTitle"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
